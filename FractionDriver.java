@@ -1,28 +1,24 @@
-public class FractionDriver{
-	public static void main(String[] args){
-		Fraction f1 = new Fraction(22,52);
-		Fraction f2 = new Fraction(12,32);
+public class FractionDriver {
 
-		Fraction f6 = new Fraction(80,11);
-		Fraction f7 = new Fraction (6,7);
+    public static void main(String [] args) {
 
-		        System.out.println(f2);
+    Fraction def = new Fraction();
+    Fraction half = new Fraction(1, 2);
+    Fraction str = new Fraction("7/8");
+    Fraction f = new Fraction(13,91);
+    f.reduce();
+    System.out.println(f);
+    
 
-
-		System.out.println(f1);
-
-		   Fraction quotient = Fraction.mimi(f1, f2);
-        System.out.println(quotient);
-
-		Fraction product = Fraction.mult(f2, f2);
-        System.out.println(product);
-      
-
-		Fraction f8 = new Fraction(67,105);
-		f8.reduce();
-		System.out.println(f8);
+     Fraction sum = new Fraction(0, 1);
+Fraction oneSeventh = new Fraction(1, 7); {
+        for (int i = 0; i < 7; i++) {
+            sum = Fraction.add(sum, oneSeventh);
+        }
+        System.out.println("7 x 1/7 =" + sum); 
+    }
+}
 
 
-		
 
-		}
+}
